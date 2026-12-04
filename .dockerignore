@@ -1,0 +1,27 @@
+# Keep the build context to what the image needs:
+# go.mod, go.sum, cmd/, internal/, docker-entrypoint.sh (and the Dockerfile).
+
+# VCS, CI and editor/agent metadata
+.git
+.gitignore
+.github
+.idea
+.vscode
+.claude
+.golangci.yml
+
+# Secrets and local runtime data (OAuth token lives in output/)
+.env
+.env.*
+output/
+*.json
+
+# Build/test artifacts
+spotisafe
+coverage.out
+*.test
+
+# Docs and compose files
+*.md
+compose*.yaml
+compose*.yml
